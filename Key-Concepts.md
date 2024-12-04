@@ -1,7 +1,7 @@
 ### Note Canonical Number
 
 A 0-11 value representing one of the twelve unique note identities irrespective of actual note (i.e. octave).
-The notes of the C Major scale map to this set and act as an anchor for naming all other notes
+The notes of the C Major scale map to this set and act as an anchor for naming all other notes.
 * C: 0
 * D: 2
 * E: 4
@@ -9,6 +9,8 @@ The notes of the C Major scale map to this set and act as an anchor for naming a
 * G: 7
 * A: 9
 * B: 11
+
+This scales wraps in both directions, i.e. when applying a sharp modifier to B to get B#, you advance the Canonical Note Number by 1 to arrive at 0.
 
 ### Modifier
 
@@ -26,6 +28,8 @@ This is a modifier appended to a note name to describe how a note letter name de
 * bbbbb (-5)
 
 For example, the Canonical Note Number for A is 9. Applying a flat to A decrements the canonical note number by one, giving us 8.
+
+Another example, applying a modifier bbbb to D, who's Canonical Note Number is 2, yields 10.
 
 ### Canonical Note
 
