@@ -14,7 +14,7 @@ The notes of the C Major scale map to this set and act as an anchor for naming a
 
 This is a modifier appended to a note name to describe how a note letter name deviates from it's C Major Scale to Canonical Note Number mapping.
 
-* # (+1)
+* \# (+1)
 * b (-1)
 * x (+2)
 * bb (-2)
