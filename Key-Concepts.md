@@ -14,7 +14,7 @@ This scales wraps in both directions, i.e. when applying a sharp modifier to B t
 
 ### Modifier
 
-This is a modifier appended to a note name to describe how a note letter name deviates from it's C Major Scale to Canonical Note Number mapping.
+This is a modifier appended to a note name and applied to a Canonical Note Number, used to describe how a note letter name deviates from it's C Major Scale to Canonical Note Number mapping.
 
 * \# (+1)
 * b (-1)
