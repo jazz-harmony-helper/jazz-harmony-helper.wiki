@@ -10,6 +10,23 @@ The notes of the C Major scale map to this set and act as an anchor for naming a
 * A: 9
 * B: 11
 
+### Modifier
+
+This is a modifier appended to a note name to describe how a note letter name deviates from it's C Major Scale to Canonical Note Number mapping.
+
+* # (+1)
+* b (-1)
+* x (+2)
+* bb (-2)
+* #x (+3)
+* bbb (-3)
+* xx (+4)
+* bbbb (-4)
+* #xx (+5)
+* bbbbb (-5)
+
+For example, the Canonical Note Number for A is 9. Applying a flat to A decrements the canonical note number by one, giving us 8.
+
 ### Canonical Note
 
 A combination of a canonical note number, a letter name, and a modifier. We can use the letter name and modifier to derive the canonical note number and store this information for later. For example, D# has a letter name of D and a modifier of # (1 sharp). Therefore starting with the Note Canonical Number mapping to the note letter name in the C Major Scale (i.e., D: 2), we can apply the modifier (# 1 sharp) to find the note canonical number corresponding to D#, which is 3.
