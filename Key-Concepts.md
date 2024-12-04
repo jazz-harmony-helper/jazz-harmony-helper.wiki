@@ -10,7 +10,7 @@ The notes of the C Major scale map to this set and act as an anchor for naming a
 * A: 9
 * B: 11
 
-This scales wraps in both directions, i.e. when applying a sharp modifier to B to get B#, you advance the Canonical Note Number by 1 to arrive at 0.
+This scales wraps in both directions, i.e. when applying a sharp modifier to B to get B#, you advance the Canonical Note Number of 11 by 1 to arrive at 0.
 
 ### Modifier
 
