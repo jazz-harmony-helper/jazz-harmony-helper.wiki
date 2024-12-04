@@ -33,7 +33,7 @@ Another example, applying a quadruple flat (bbbb, -4) to D, who's Canonical Note
 
 ### Canonical Note
 
-A combination of a canonical note number, a letter name, and a modifier.
+A combination of a canonical note number, a letter name, and a modifier, which acts as one of multiple identities for a Note Canonical Number.
 
 In conjunction with the C Major Scale Canonical Note Number mappings, we can do the following:
 * Using the Canonical Note Number and letter name, we can compute the modifier.
