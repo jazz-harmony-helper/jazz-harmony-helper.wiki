@@ -33,7 +33,13 @@ Another example, applying a quadruple flat (bbbb, -4) to D, who's Canonical Note
 
 ### Canonical Note
 
-A combination of a canonical note number, a letter name, and a modifier. We can use the letter name and modifier to derive the canonical note number and store this information for later. For example, D# has a letter name of D and a modifier of # (1 sharp). Therefore starting with the Note Canonical Number mapping to the note letter name in the C Major Scale (i.e., D: 2), we can apply the modifier (# 1 sharp) to find the note canonical number corresponding to D#, which is 3.
+A combination of a canonical note number, a letter name, and a modifier.
+
+In conjunction with the C Major Scale Canonical Note Number mappings, we can do the following:
+* Using the Canonical Note Number and letter name, we can compute the modifier.
+* Using the letter name and modifier, we can compute the canonical note number.
+
+We can use the letter name and modifier to derive the canonical note number and store this information for later. For example, D# has a letter name of D and a modifier of # (1 sharp). Therefore starting with the Note Canonical Number mapping to the note letter name in the C Major Scale (i.e., D: 2), we can apply the modifier (# 1 sharp) to find the note canonical number corresponding to D#, which is 3.
 
 ### Interval
 
