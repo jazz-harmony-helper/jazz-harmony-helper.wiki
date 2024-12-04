@@ -27,9 +27,9 @@ This is a modifier appended to a note name and applied to a Canonical Note Numbe
 * #xx (+5)
 * bbbbb (-5)
 
-For example, the Canonical Note Number for A is 9. Applying a flat to A decrements the canonical note number by one, giving us 8.
+For example, the Canonical Note Number for A is 9. Applying a flat (b, -1) to A decrements the canonical note number by one, giving us 8.
 
-Another example, applying a modifier bbbb to D, who's Canonical Note Number is 2, yields 10.
+Another example, applying a quadruple flat (bbbb, -4) to D, who's Canonical Note Number is 2, yields 10.
 
 ### Canonical Note
 
