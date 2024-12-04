@@ -54,6 +54,7 @@ The number which designates the position of a note in a scale. E.g. the C Major 
 * G: 5
 * A: 6
 * B: 7
+
 These are used when resolving a note using an interval and a base note. E.g. when finding the note that is a Minor Sixth above C, we perform the following steps:
 1. Find the scale degree corresponding to the interval. A Minor Sixth is a type of sixth, so if we were to start on scale degree 1, we would want to find the letter name of the note occupying scale degree 6.
 2. The difference between these two scale degrees is 5 (6 - 1).
