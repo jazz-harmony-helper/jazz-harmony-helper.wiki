@@ -91,7 +91,7 @@ Each of the seven letter names occurs once and only once among the seven scale d
 * Db: 6
 * Eb: 7
 
-These are used when resolving a note using an interval and a base note. E.g. when finding the note that is a Minor Sixth above C, we perform the following steps:
+Scale degrees are used when resolving a note using an interval and a base note. E.g. when finding the note that is a Minor Sixth above C, we perform the following steps:
 1. Find the scale degree corresponding to the interval. A Minor Sixth is a type of sixth, so if we were to start on scale degree 1, we would want to find the letter name of the note occupying scale degree 6.
 2. The difference between these two scale degrees is 5 (6 - 1).
 3. With C as our scale degree 1, we need to advance 5 letter names. C -> D -> E -> F -> G -> A; We arrive on A.
